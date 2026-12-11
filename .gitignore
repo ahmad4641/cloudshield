@@ -1,0 +1,32 @@
+# Dependencies & builds
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/public/cesium/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ML artifacts & large local datasets
+ml/artifacts/*.pkl
+ml/artifacts/*.joblib
+data/raw/
+data/processed/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
